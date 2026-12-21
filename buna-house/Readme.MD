@@ -2,7 +2,7 @@
 
 A simple one-page coffee shop website with a short story about Ethiopian coffee and a demo order form.
 
-**Live demo:** https://hk12214.github.io/shecodes-chalenge/buna-house
+**Live demo:** https://hk12214.github.io/shecodes-chalenge/buna-house/
 
 ## Features
 
