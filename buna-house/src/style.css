@@ -1,136 +1,121 @@
 :root {
-    --page: #eef3ee;
-    --card: #fff;
-    --ink: #1d2b22;
-    --accent: #17663f;
-    --on-accent: #fff;
-    --sun: #f2c230;
-    --line: #d5ded6;
-    color-scheme: light;
-    box-sizing: border-box;
-    padding-top: env(safe-area-inset-top, 0px);
-    padding-bottom: env(safe-area-inset-bottom, 0px);
-}
-
-@media (prefers-color-scheme:dark) {
-    :root:not([data-theme="light"]) {
-        --page: #101813;
-        --card: #19241d;
-        --ink: #e8f0ea;
-        --accent: #6fce9b;
-        --on-accent: #0d1a12;
-        --line: #34443a;
-        color-scheme: dark;
-    }
+  --page: #eef3ee;
+  --card: #fff;
+  --ink: #1d2b22;
+  --accent: #17663f;
+  --on-accent: #fff;
+  --sun: #f2c230;
+  --line: #d5ded6;
+  color-scheme: light;
 }
 
 :root[data-theme="dark"] {
-    --page: #101813;
-    --card: #19241d;
-    --ink: #e8f0ea;
-    --accent: #6fce9b;
-    --on-accent: #0d1a12;
-    --line: #34443a;
-    color-scheme: dark;
+  --page: #101813;
+  --card: #19241d;
+  --ink: #e8f0ea;
+  --accent: #6fce9b;
+  --on-accent: #0d1a12;
+  --line: #34443a;
+  color-scheme: dark;
 }
 
-*,
-*::before,
-*::after {
-    box-sizing: inherit;
-}
-
-html {
-    scroll-padding-top: env(safe-area-inset-top, 0px);
+*, *::before, *::after {
+  box-sizing: border-box;
 }
 
 body {
-    margin: 0;
-    padding: 32px 16px;
-    background: var(--page);
-    color: var(--ink);
-    font: 18px/1.65 system-ui, sans-serif;
+  margin: 0;
+  padding: 32px 16px;
+  background: var(--page);
+  color: var(--ink);
+  font: 18px/1.65 system-ui, sans-serif;
 }
 
 main {
-    max-width: 550px;
-    margin: 0 auto;
-    padding: clamp(20px, 6vw, 40px);
-    background: var(--card);
-    border-radius: 16px;
+  max-width: 550px;
+  margin: 0 auto;
+  padding: clamp(20px, 6vw, 40px);
+  background: var(--card);
+  border-radius: 16px;
 }
 
-h1,
-h2 {
-    text-align: center;
-    font-family: Georgia, serif;
-    line-height: 1.2;
-    margin: 0;
+h1, h2 {
+  margin: 0;
+  text-align: center;
+  font-family: Georgia, serif;
+  line-height: 1.2;
 }
 
 h1 {
-    font-size: clamp(34px, 10vw, 48px);
-    color: var(--accent);
+  font-size: clamp(34px, 10vw, 48px);
+  color: var(--accent);
 }
 
 h2 {
-    font-size: 22px;
-    font-weight: 400;
-    margin: 8px 0 24px;
+  margin: 8px 0 24px;
+  font-size: 22px;
+  font-weight: 400;
 }
 
 svg {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 12px;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
 }
 
 a {
-    color: var(--accent);
+  color: var(--accent);
 }
 
 form {
-    border-top: 1px solid var(--line);
-    padding-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
 }
 
 label {
-    display: block;
-    margin-top: 14px;
-    font-weight: 600;
+  display: block;
+  margin-top: 14px;
+  font-weight: 600;
 }
 
-input,
-button {
-    width: 100%;
-    font: inherit;
-    border-radius: 8px;
+input, button {
+  width: 100%;
+  font: inherit;
+  border-radius: 8px;
 }
 
 input {
-    padding: 10px 12px;
-    border: 1px solid var(--line);
-    background: transparent;
-    color: inherit;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: inherit;
 }
 
 button {
-    margin-top: 24px;
-    padding: 14px;
-    border: 0;
-    background: var(--accent);
-    color: var(--on-accent);
-    font-weight: 700;
-    cursor: pointer;
+  margin-top: 24px;
+  padding: 14px;
+  border: 0;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+  cursor: pointer;
 }
 
 :focus-visible {
-    outline: 3px solid var(--sun);
-    outline-offset: 2px;
+  outline: 3px solid var(--sun);
+  outline-offset: 2px;
 }
 
 #message {
-    font-weight: 600;
-    text-align: center;
+  text-align: center;
+  font-weight: 600;
+}
+
+#theme {
+  display: block;
+  width: auto;
+  margin: 0 0 16px auto;
+  padding: 6px 14px;
+  font-size: 15px;
 }
