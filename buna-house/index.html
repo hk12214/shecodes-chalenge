@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Buna House: Fresh Ethiopian Coffee</title>
+<meta name="claude:search" content="A one-page coffee shop site called Buna House. Visitors read about Ethiopian coffee and try a simple order form. It has a single card layout in deep green, white and yellow.">
+<link href="src/style.css" rel="stylesheet">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Buna House</h1>
+    <h2>Fresh Ethiopian Coffee</h2>
+  </header>
+
+  <svg viewBox="0 0 400 220" role="img" aria-label="A jebena coffee pot beside a small cup">
+    <rect width="400" height="220" fill="#17663f"/>
+    <circle cx="315" cy="55" r="30" fill="#f2c230"/>
+    <g fill="#1b120e">
+      <circle cx="150" cy="140" r="52"/>
+      <path d="M135 95 L139 45 H161 L165 95 Z"/>
+      <path d="M192 135 L238 92 L246 101 L200 160 Z"/>
+    </g>
+    <path d="M141 55 Q88 70 103 125" fill="none" stroke="#1b120e" stroke-width="10"/>
+    <path d="M262 150 H318 L308 190 H272 Z" fill="#fff"/>
+    <rect y="190" width="400" height="30" fill="#f2c230"/>
+  </svg>
+
+  <p>Ethiopia is known as the birthplace of Arabica coffee. In the traditional ceremony, beans are roasted, ground and brewed in a clay pot called a jebena, then served in three rounds: abol, tona and bereka.</p>
+  <p><a href="https://en.wikipedia.org/wiki/Coffee_production_in_Ethiopia" target="_blank" rel="noopener">Read on Wikipedia</a></p>
+
+  <form id="order">
+    <label for="cups">How many cups?</label>
+    <input id="cups" type="number" min="1" max="50" value="1" required>
+    <label for="name">Your first name</label>
+    <input id="name" autocomplete="given-name" required>
+    <button type="submit">Order coffee</button>
+    <p id="message" role="status"></p>
+  </form>
+</main>
+<script src="src/index.js"></script>
+</body>
+</html>
